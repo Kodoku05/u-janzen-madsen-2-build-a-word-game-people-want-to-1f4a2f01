@@ -67,6 +67,8 @@ export function playSound(name) {
   else if (name === 'fanfare') [523, 659, 784, 1047].forEach((frequency, index) => note(frequency, 0.27, 'sine', 0.11, index * 0.13));
 }
 
+export function wakeAudio() { return ensureAudio(); }
+
 export function toggleMute() {
   isMuted = !isMuted;
   if (context && master) master.gain.setTargetAtTime(isMuted ? 0 : 0.72, context.currentTime, 0.04);

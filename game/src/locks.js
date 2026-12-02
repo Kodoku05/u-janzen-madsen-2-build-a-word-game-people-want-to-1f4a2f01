@@ -1,7 +1,7 @@
 export const LOCKS = [
   { anchor: 'CAT', clue: 'Worn on the head', answer: 'HAT', ending: 'AT', rhymes: ['BAT', 'MAT', 'RAT', 'SAT', 'PAT', 'FLAT'], alternates: [], decoys: ['B', 'R'], seconds: 45 },
   { anchor: 'STAR', clue: 'A vehicle with four wheels', answer: 'CAR', ending: 'AR', rhymes: ['BAR', 'FAR', 'JAR', 'TAR', 'SCAR'], alternates: [], decoys: ['P', 'L'], seconds: 45 },
-  { anchor: 'MOON', clue: 'You eat soup with it', answer: 'SPOON', ending: 'OON', rhymes: ['SOON', 'NOON', 'TUNE'], alternates: [], decoys: ['G', 'A', 'R'], seconds: 40 },
+  { anchor: 'MOON', clue: 'You eat soup with it', answer: 'SPOON', ending: 'OON', rhymes: ['SOON', 'NOON', 'LOON'], alternates: [], decoys: ['G', 'A', 'R'], seconds: 40 },
   { anchor: 'CAKE', clue: 'It slithers and hisses', answer: 'SNAKE', ending: 'AKE', rhymes: ['BAKE', 'LAKE', 'MAKE', 'RAKE', 'TAKE'], alternates: [], decoys: ['L', 'D', 'O'], seconds: 40 },
   { anchor: 'LIGHT', clue: 'When day turns dark', answer: 'NIGHT', ending: 'IGHT', rhymes: ['SIGHT', 'MIGHT', 'TIGHT', 'FIGHT'], alternates: [], decoys: ['A', 'R', 'O'], seconds: 40 },
   { anchor: 'BELL', clue: "A crab's hard home on the beach", answer: 'SHELL', ending: 'ELL', rhymes: ['WELL', 'SELL', 'TELL', 'YELL'], alternates: [], decoys: ['A', 'I', 'R', 'U'], seconds: 35 },

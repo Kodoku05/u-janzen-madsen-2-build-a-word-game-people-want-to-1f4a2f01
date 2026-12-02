@@ -1,5 +1,5 @@
 import { advance, buyHint, makeState, putTile, returnTile, startGame, submitGuess, tick, typeLetter } from './state.js';
-import { playSound, toggleMute } from './audio.js';
+import { playSound, toggleMute, wakeAudio } from './audio.js';
 
 function afterPhase(ctx, effect) {
   if (!effect) return;
@@ -10,6 +10,7 @@ function afterPhase(ctx, effect) {
 export function performAction(action, ctx) {
   const { state } = ctx;
   if (action.type === 'start') {
+    wakeAudio();
     startGame(state);
     ctx.onStart?.();
   } else if (action.type === 'tile') {
